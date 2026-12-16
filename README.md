@@ -4,6 +4,8 @@
 
 **Astro Blog Starter Template** هو مشروع يوفر هيكلًا أساسيًا لإنشاء مدونات بطريقة سهلة وسريعة. هذا القالب مصمم لدعم التدوين متعدد اللغات ويشتمل على ميزات متعددة لتحسين تجربة المستخدم.
 
+هذا الموقع هو **واجهة العرض والتعريف المساندة لمنصة AYHEM الموحدة**، وليس منتج ذكاء اصطناعي مستقلاً. يتبع هوية المشروع الأم ويعرض معلوماته وفق ما هو موثق في مستودع AYHEM المركزي.
+
 ## الميزات
 
 - **تدعم عدة لغات**: يدعم المشروع اللغة العربية والإنجليزية.
@@ -37,11 +39,11 @@ astro-blog-starter-template/
 
 ## الأوامر المتاحة
 
-| الأمر                | الوصف                    |
-|----------------------|-------------------------|
-| `npm run build`      | بناء المشروع             |
-| `npm run start`      | بدء الخادم المحلي       |
-| `npm run test`       | تشغيل الاختبارات         |
+| الأمر | الوصف |
+|---|---|
+| `npm run build` | بناء المشروع |
+| `npm run start` | بدء الخادم المحلي |
+| `npm run test` | تشغيل الاختبارات |
 
 ## إنشاء منشورات المدونة
 
@@ -79,7 +81,6 @@ date: "YYYY-MM-DD"
 
 إذا واجهت أي مشاكل، تحقق من:
 - سجل النظام.
-- وثائق التثبيت.
 
 ## دعم متعدد اللغات
 
@@ -92,3 +93,11 @@ date: "YYYY-MM-DD"
 ## معلومات الترخيص
 
 هذا المشروع مرخص بموجب رخصة MIT.
+
+## AYHEM platform identity and lineage
+
+This repository is the supporting public presentation website for **AYHEM — one unified AI platform**. It shares the parent product identity and is included as the presentation layer in the eight-repository integration map; it is not an independent AI product or a runtime microservice.
+
+See the canonical [AYHEM Unified Platform Lineage and Architecture](https://github.com/samiaymen107-rgb/AYHEM/blob/main/docs/AYHEM_UNIFIED_PLATFORM_LINEAGE_V1.md) and the [eight-repository integration graph](https://github.com/samiaymen107-rgb/AYHEM_WEB/blob/main/docs/architecture/AYHEM_EIGHT_REPOSITORY_INTEGRATION_GRAPH_V1.md).
+
+This link documents project identity and presentation responsibility. It does not imply a live API connection between the website and backend services.
